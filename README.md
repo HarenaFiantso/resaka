@@ -1,50 +1,63 @@
-This is a Kotlin Multiplatform project targeting Android, iOS, Desktop (JVM).
+<div align="center">
 
-* [/composeApp](./composeApp/src) is for code that will be shared across your Compose Multiplatform applications.
-  It contains several subfolders:
-    - [commonMain](./composeApp/src/commonMain/kotlin) is for code that’s common for all targets.
-    - Other folders are for Kotlin code that will be compiled for only the platform indicated in the folder name.
-      For example, if you want to use Apple’s CoreCrypto for the iOS part of your Kotlin app,
-      the [iosMain](./composeApp/src/iosMain/kotlin) folder would be the right place for such calls.
-      Similarly, if you want to edit the Desktop (JVM) specific part, the [jvmMain](./composeApp/src/jvmMain/kotlin)
-      folder is the appropriate location.
+<h1 style="margin: 0;">Resaka 💬</h1>
 
-* [/iosApp](./iosApp/iosApp) contains iOS applications. Even if you’re sharing your UI with Compose Multiplatform,
-  you need this entry point for your iOS app. This is also where you should add SwiftUI code for your project.
+<p>❝Fast, modern, and cross-platform, a real-time messaging app built with Kotlin Multiplatform❞</p>
 
-### Build and Run Android Application
+<div align="center" style="margin-bottom: 1rem; margin-top: 1rem;">
+  <img src="https://img.shields.io/badge/Kotlin-7f52ff?style=for-the-badge&logo=kotlin&logoColor=white" alt="">
+  <img src="https://img.shields.io/badge/Compose_Multiplatform-3ddc84?style=for-the-badge" alt="">
+  <img src="https://img.shields.io/badge/WebSocket-2f9e44?style=for-the-badge" alt="">
+  <img src="https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black" alt="">
+  <img src="https://img.shields.io/badge/Clean_Architecture-4c6ef5?style=for-the-badge" alt="">
+  <img src="https://img.shields.io/badge/License-MIT-495057?style=for-the-badge" alt="">
+</div>
 
-To build and run the development version of the Android app, use the run configuration from the run widget
-in your IDE’s toolbar or build it directly from the terminal:
+</div>
 
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:assembleDebug
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:assembleDebug
-  ```
-
-### Build and Run Desktop (JVM) Application
-
-To build and run the development version of the desktop app, use the run configuration from the run widget
-in your IDE’s toolbar or run it directly from the terminal:
-
-- on macOS/Linux
-  ```shell
-  ./gradlew :composeApp:run
-  ```
-- on Windows
-  ```shell
-  .\gradlew.bat :composeApp:run
-  ```
-
-### Build and Run iOS Application
-
-To build and run the development version of the iOS app, use the run configuration from the run widget
-in your IDE’s toolbar or open the [/iosApp](./iosApp) directory in Xcode and run it from there.
+> [!IMPORTANT]
+> This project is a learning-driven, production-oriented Kotlin Multiplatform messaging application.
+>
+> It is not fully production-ready yet, but is actively evolving.
 
 ---
 
-Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+## What is Resaka?
+
+**Resaka** is a real-time messaging application built for **Android, iOS, and Desktop** using **Kotlin Multiplatform** and **Compose Multiplatform**.
+
+It is designed as a **modern full-stack mobile system**, showcasing scalable architecture, real-time communication, and cross-platform UI development from a single codebase.
+
+---
+
+## Features
+
+- Real-time messaging with WebSockets
+- JWT-based authentication system
+- Cross-platform UI (Android, iOS, Desktop)
+- Push notifications via Firebase
+- Local caching with Room
+- Multi-module architecture (KMP)
+- ️Desktop support with native integrations
+- Clean Architecture principles
+- Shared business logic across platforms
+
+---
+
+## What you'll learn
+
+- Kotlin Multiplatform & Compose Multiplatform fundamentals
+- Scalable multi-module architecture design
+- Gradle setup for shared codebases
+- Real-time systems with WebSocket
+- Authentication & token management (JWT)
+- Firebase integration (Messaging & Notifications)
+- Local persistence with Room
+- Platform-specific integrations (Android/iOS/Desktop)
+- Clean Architecture & best practices
+
+---
+
+## License
+
+MIT License © Fiantso Harena
